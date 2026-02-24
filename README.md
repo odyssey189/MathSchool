@@ -1,0 +1,2 @@
+# MathSchool
+GitHubCopilot Exam
